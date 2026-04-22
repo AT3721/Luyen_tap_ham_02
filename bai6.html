@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 6: Kiểm tra số nguyên dương</title>
+</head>
+
+<body>
+    <p>Nhập số vào ô dưới: </p>
+    <input type="number" oninput="kiemTra(this.value)" onchange="kiemTra(this.value)">
+    <p>Số nguyên dương = True</p>
+    <p id="dauRa"></p>
+
+    <script>
+        function kiemTra(n) {
+            if (n === null || n <= 0 || isNaN(n)) {
+                document.getElementById("dauRa").innerHTML = "False";
+            } else {
+                document.getElementById("dauRa").innerHTML = "True";
+            }
+        }
+    </script>
+</body>
+
+</html>

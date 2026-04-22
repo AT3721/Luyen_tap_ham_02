@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 3: Tính giai thừa</title>
+</head>
+
+<body>
+    <p>Nhập số nguyên dương bất kỳ: <input type="number" onchange="giaiThua(this.value)" onclick="giaiThua(this.value)">
+    </p>
+    <p><span id="ketQuaGiaiThua"></span></p>
+    <script>
+        function giaiThua(n) {
+            let ketQua = 1;
+            n = Number(n);
+            if (n < 0) {
+                ketQua = "Vui lòng nhập lại";
+            } else {
+                for (i = 1; i <= n; i++) {
+                    ketQua *= i;
+                }
+            }
+            document.getElementById("ketQuaGiaiThua").innerHTML = n + "!" + " = " + ketQua;
+        }
+    </script>
+</body>
+
+</html>

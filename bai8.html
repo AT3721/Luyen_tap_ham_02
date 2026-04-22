@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 8: Đảo ngược mảng</title>
+</head>
+
+<body>
+    <p>Nhập mảng A <input type="text" id="mangA" placeholder="1, 2, 3..."></p>
+    <p>Nhập mảng B <input type="text" id="mangB" placeholder="1, 2, 3..."></p>
+    <button onclick="daoNguoc()">Swap</button>
+    <p id="dauRa"></p>
+    <script>
+        function daoNguoc() {
+            let a = document.getElementById("mangA").value;
+            let b = document.getElementById("mangB").value;
+
+            let arrA = a.split(",").map(item => Number(item.trim()));
+            let arrB = b.split(",").map(item => Number(item.trim()));
+
+            [arrA, arrB] = [arrB, arrA];
+
+            document.getElementById("dauRa").innerHTML = "A: [" + arrA + "]<br>" + "B: [" + arrB + "]";
+        }
+    </script>
+</body>
+
+</html>

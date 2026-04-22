@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2: Diện tích và chu vi hình tròn</title>
+</head>
+
+<body>
+    <p>Điền bán kính đường tròn (r) vào ô dưới đây: </p>
+    <input type="number" placeholder="Viết vào đây" onchange="tinhToan(this.value)" oninput="tinhToan(this.value)">
+    <p id="chuVi"></p>
+    <p id="dienTich"></p>
+
+    <script>
+        function tinhToan(number) {
+            let c = number * 2 * Math.PI;
+            let s = number * number * Math.PI;
+            document.getElementById("chuVi").innerHTML = "Chu vi đường tròn: " + c.toFixed(2);
+            document.getElementById("dienTich").innerHTML = "Diện tích đường tròn:" + s.toFixed(2);
+        }
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 7: Đổi chỗ 2 số nguyên</title>
+</head>
+
+<body>
+    <p>Nhập 2 số nguyên: </p>
+    <p>A =<input type="number" id="no1"></p>
+    <p>B =<input type="number" id="no2"></p>
+    <button onclick="doiCho()">Change</button>
+    <p id="dauRa"></p>
+
+    <script>
+        function doiCho() {
+            let a = document.getElementById("no1").value;
+            let b = document.getElementById("no2").value;
+
+            let c = a;
+            a = b;
+            b = c;
+            document.getElementById("dauRa").innerHTML = "A= " + a + "<br>B= " + b;
+        }
+    </script>
+</body>
+
+</html>

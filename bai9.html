@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 9: Kiểm tra ký tự trong mảng</title>
+</head>
+
+<body>
+    <p>Nhập mảng: <input type="text" id="mang" placeholder="VD: abc213"></p>
+    <p>Nhập ký tự cần tìm: <input type="text" id="kyTu" placeholder="VD: a"></p>
+    <button onclick="kiemTra()">Check</button>
+    <p id="dauRa"></p>
+
+    <script>
+        function kiemTra() {
+            let mang = document.getElementById("mang").value;
+            let kyTu = document.getElementById("kyTu").value;
+
+            let arr = mang.split("").map(item => item.trim());
+
+            let cnt = 0;
+            for (let i = 0; i < arr.length; i++) {
+                if (arr[i] == kyTu) {
+                    cnt++;
+                }
+            }
+            if (cnt === 0) {
+                cnt = -1;
+            }
+            document.getElementById("dauRa").innerHTML = cnt;
+        }
+    </script>
+</body>
+
+</html>

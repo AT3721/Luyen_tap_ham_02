@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 5: Tìm số nguyên nhỏ nhất</title>
+</head>
+
+<body>
+    <p>Nhập 3 số nguyên bất kỳ</p>
+    <input type="number" id="no1">
+    <input type="number" id="no2">
+    <input type="number" id="no3">
+    <button onclick="kiemTra()">Check</button>
+    <p id="ketQua"></p>
+
+    <script>
+        function kiemTra() {
+            let no1 = Number(document.getElementById("no1").value);
+            let no2 = Number(document.getElementById("no2").value);
+            let no3 = Number(document.getElementById("no3").value);
+            let min = Math.min(no1, no2, no3);
+            document.getElementById("ketQua").innerHTML = "Số nhỏ nhất trong 3 số là: " + min;
+        }
+    </script>
+</body>
+
+</html>

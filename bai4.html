@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4: Kiểm tra ký tự số</title>
+</head>
+
+<body>
+    <p>Nhập vào ô bên dưới</p>
+    <input type="text" onchange="kiemTra(this.value)" oninput="kiemTra(this.value)">
+    <p><i>True: số - False: không phải số</i></p>
+    <p id="ketQua"></p>
+    <script>
+        function kiemTra(m) {
+            let n = m.trim();
+            if (isNaN(n)|| n === "" || n === null) {
+                document.getElementById("ketQua").innerHTML = "False";
+            } else {
+                document.getElementById("ketQua").innerHTML = "True";
+            }
+        }
+    </script>
+</body>
+
+</html>
